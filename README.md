@@ -47,6 +47,7 @@ I build clean, fast, and minimal products that just work. Dark theme. Always.
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Nothing OS](https://img.shields.io/badge/Nothing%20OS-000000?style=for-the-badge&logo=nothing&logoColor=white)
 
 </div>
 
